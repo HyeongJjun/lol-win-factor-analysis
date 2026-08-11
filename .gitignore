@@ -1,0 +1,15 @@
+# 프로젝트 루트에 .gitignore 파일로 저장해서 쓰세요.
+# 특히 riot_api_key.txt는 절대 GitHub에 올라가면 안 됩니다.
+
+riot_api_key.txt
+riot_venv/
+__pycache__/
+*.pyc
+data/raw_matches/
+data/profiles/
+data/state/
+data/*.csv
+*.log
+models/*.pkl
+models/*.joblib
+.ipynb_checkpoints/
